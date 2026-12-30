@@ -1,0 +1,12 @@
+{
+ "glitch":{"sounds":["oldfriend:glitch"]},
+ "static":{"sounds":["oldfriend:static"]},
+ "friend_appear":{"sounds":["oldfriend:friend_appear"]},
+ "friend_vanish":{"sounds":["oldfriend:friend_vanish"]},
+ "scream":{"sounds":["oldfriend:scream"]},
+ "jumpscare":{"sounds":["oldfriend:jumpscare"]},
+ "ambient_mine":{"sounds":["oldfriend:ambient_mine"]},
+ "music_chase":{"sounds":["oldfriend:music_chase"]},
+ "growl":{"sounds":["oldfriend:growl"]},
+ "portal_hum":{"sounds":["oldfriend:portal_hum"]}
+}
